@@ -51,7 +51,7 @@ Other components:
   OFL-PT-Sans.txt                            PT Sans and PT Sans Caption fonts
                                              (ParaType), SIL Open Font License 1.1,
                                              embedded as bitmap glyphs
-  MIT-ws.txt                                 the `ws` npm package 8.22.0, the plugin's
+  MIT-ws.txt                                 the `ws` npm package 8.23.0, the plugin's
                                              only runtime dependency; the plugin archive
                                              does not contain it, OpenClaw installs it
                                              from npm together with the plugin

@@ -42,7 +42,7 @@
     "sync:manifest": "node scripts/sync-manifest.mjs"
   },
   "dependencies": {
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "peerDependencies": {
     "openclaw": ">=2026.10.8 <2027"
